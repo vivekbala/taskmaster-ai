@@ -1,0 +1,94 @@
+{
+  "project": {
+    "name": "TaskMaster Demo App",
+    "description": "Build a modern React todo application with TaskMaster AI",
+    "goal": "Create a fully functional todo app with add, edit, delete, and filter capabilities"
+  },
+  "tasks": [
+    {
+      "id": "task-1",
+      "title": "Set up React project structure",
+      "description": "Initialize React app with proper folder structure and dependencies",
+      "status": "completed",
+      "priority": "high",
+      "estimatedTime": "15 minutes",
+      "dependencies": [],
+      "completedAt": "2024-09-06T17:20:00Z"
+    },
+    {
+      "id": "task-2", 
+      "title": "Create Todo component",
+      "description": "Build the main Todo component with state management",
+      "status": "completed",
+      "priority": "high",
+      "estimatedTime": "20 minutes",
+      "dependencies": ["task-1"],
+      "completedAt": "2024-09-06T17:35:00Z"
+    },
+    {
+      "id": "task-3",
+      "title": "Implement add todo functionality",
+      "description": "Add ability to create new todos with form input",
+      "status": "completed", 
+      "priority": "high",
+      "estimatedTime": "15 minutes",
+      "dependencies": ["task-2"],
+      "completedAt": "2024-09-06T17:50:00Z"
+    },
+    {
+      "id": "task-4",
+      "title": "Add edit and delete features",
+      "description": "Implement edit and delete functionality for todos",
+      "status": "in-progress",
+      "priority": "medium",
+      "estimatedTime": "25 minutes",
+      "dependencies": ["task-3"],
+      "startedAt": "2024-09-06T17:55:00Z"
+    },
+    {
+      "id": "task-5",
+      "title": "Implement filtering system",
+      "description": "Add filter options (all, active, completed)",
+      "status": "pending",
+      "priority": "medium", 
+      "estimatedTime": "20 minutes",
+      "dependencies": ["task-4"]
+    },
+    {
+      "id": "task-6",
+      "title": "Add styling and responsive design",
+      "description": "Apply modern CSS styling and ensure mobile responsiveness",
+      "status": "pending",
+      "priority": "low",
+      "estimatedTime": "30 minutes",
+      "dependencies": ["task-5"]
+    },
+    {
+      "id": "task-7",
+      "title": "Add local storage persistence",
+      "description": "Save todos to localStorage for persistence across sessions",
+      "status": "pending",
+      "priority": "low",
+      "estimatedTime": "15 minutes",
+      "dependencies": ["task-6"]
+    },
+    {
+      "id": "task-8",
+      "title": "Write tests and documentation",
+      "description": "Add unit tests and update README with usage instructions",
+      "status": "pending",
+      "priority": "low",
+      "estimatedTime": "25 minutes",
+      "dependencies": ["task-7"]
+    }
+  ],
+  "statistics": {
+    "totalTasks": 8,
+    "completedTasks": 3,
+    "inProgressTasks": 1,
+    "pendingTasks": 4,
+    "completionPercentage": 37.5,
+    "estimatedTotalTime": "165 minutes",
+    "actualTimeSpent": "65 minutes"
+  }
+}
